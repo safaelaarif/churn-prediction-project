@@ -1,0 +1,19 @@
+# Churn Prediction Project
+
+## Objectif
+Analyser le churn client dans un contexte marketing.
+
+## Outils
+- Python
+- Pandas
+- Matplotlib
+- Kaggle Dataset
+
+## Étapes
+- Nettoyage des données
+- Analyse exploratoire (EDA)
+- Visualisation
+- Conclusion
+
+## Résultat
+Identification des facteurs influençant le churn.
